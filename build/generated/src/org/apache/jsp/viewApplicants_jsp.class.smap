@@ -1,0 +1,17 @@
+SMAP
+viewApplicants_jsp.java
+JSP
+*S JSP
+*F
++ 0 viewApplicants.jsp
+viewApplicants.jsp
+*L
+1,13:46
+13,55:59
+67,4:114
+71,3:118,3
+74,4:127
+78,2:131,3
+80,18:137
+97,6:155
+*E
